@@ -1,0 +1,9 @@
+numpy
+matplotlib
+openai
+requests
+boto3
+pandas
+scipy
+python-dotenv
+jupyter

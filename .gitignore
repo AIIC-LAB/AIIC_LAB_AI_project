@@ -1,0 +1,6 @@
+.env
+__pycache__/
+output/*.dat
+output/*.txt
+output/*.csv
+output/*.cir
